@@ -56,3 +56,5 @@ Pixabay tracks kept getting YouTube Content ID claims, so from 2026-10-09 every 
 | tiny-wings-tall-berries_flowmusic-ai.m4a | Tofu #45 | 2026-11-22 |
 | pie-and-paws_flowmusic-ai.m4a | Mochi #52 | 2026-11-24 |
 | snowday-hide-and-seek_flowmusic-ai.m4a | Tofu #47 | 2026-11-24 |
+| kitchen-mischief-elephant_flowmusic-ai.m4a | Mochi #57 | 2026-11-29 |
+| snowy-streetlamp-friends_flowmusic-ai.m4a | Tofu #52 | 2026-11-29 |
