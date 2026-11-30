@@ -14,6 +14,11 @@ description: 상품/쿠팡 없이 AI로 ASMR 영상을 만든다. 수면용 1시
 - **제목·캡션·해시태그에 "AI" 를 쓰지 않는다 (2026-11-22 사용자 확정).** 검색·추천 관심 신호를 깎는다. `#aistory` 는 `#cozystory` 로 바꾼다. 유튜브 제목 끝은 채널명 없이 ` #N` 만 붙인다(Tofu 와 같은 형식). 예: `He Couldn't Reach the Orange... So Mochi Rolled It Over 🍊🛁 #47`. 플랫폼의 AI 라벨 스위치는 그대로 켠다(정책 의무).
 - 채널 표시 이름 (2026-11-22 변경): Mochi 유튜브·인스타 = **Cozy Mochi Story** (예전 Cozy AI Story, 핸들 @aistorycozy 는 그대로), Tofu 유튜브 = **Tiny Tofu Story** (예전 SliceverseAI, 채널 ID UCPIWmAeY05bOdFAa8OXyQfg 그대로).
 
+## 2026-11-30 성장 프롬프트 8종
+
+기획, 소재 고갈, 후킹, 파이프라인, 알고리즘, 수익화, 주간 분석, 12개월 로드맵용 프롬프트는 `growth-prompts.md`에 있다.
+해당 단계에 들어가면 그 파일을 읽고 채널 맥락(EPISODES.md, metrics/)을 붙여 돌린다. 답이 이 파일의 실측 규칙과 부딪치면 실측 규칙이 이긴다.
+
 ## 2026-10-25 팔로우 유도 — Mochi·Tofu 스토리 전부 (제작·업로드 때 꼭 넣는다)
 
 인스타 조회수에 비해 팔로우가 안 늘었다. 팔로워 구매는 하지 않는다(반응률이 떨어져 노출이 줄고, 약관 위반이다). 대신 연재물이라는 걸 보여 준다.
