@@ -64,3 +64,5 @@ Pixabay tracks kept getting YouTube Content ID claims, so from 2026-10-09 every 
 | snowy-park-sweep_flowmusic-ai.m4a | Tofu #54 | 2026-12-01 |
 | milk-bowl-chase_flowmusic-ai.m4a | Mochi #60 | 2026-12-02 |
 | snowy-park-rescue_flowmusic-ai.m4a | Tofu #55 | 2026-12-02 |
+| sunny-kitchen-yarn_flowmusic-ai.m4a | Mochi #61 | 2026-12-03 |
+| bamboo-and-ice_flowmusic-ai.m4a | Tofu #56 | 2026-12-03 |
