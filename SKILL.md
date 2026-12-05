@@ -14,6 +14,12 @@ description: 상품/쿠팡 없이 AI로 ASMR 영상을 만든다. 수면용 1시
 - **제목·캡션·해시태그에 "AI" 를 쓰지 않는다 (2026-11-22 사용자 확정).** 검색·추천 관심 신호를 깎는다. `#aistory` 는 `#cozystory` 로 바꾼다. 유튜브 제목 끝은 채널명 없이 ` #N` 만 붙인다(Tofu 와 같은 형식). 예: `He Couldn't Reach the Orange... So Mochi Rolled It Over 🍊🛁 #47`. 플랫폼의 AI 라벨 스위치는 그대로 켠다(정책 의무).
 - 채널 표시 이름 (2026-11-22 변경): Mochi 유튜브·인스타 = **Cozy Mochi Story** (예전 Cozy AI Story, 핸들 @aistorycozy 는 그대로), Tofu 유튜브 = **Tiny Tofu Story** (예전 SliceverseAI, 채널 ID UCPIWmAeY05bOdFAa8OXyQfg 그대로).
 
+## 2026-12-05 영상 모델은 Omni 1.2 Flash — Mochi·Tofu 스토리 전부 (사용자 규칙)
+
+- 다음 회차부터 Flow 클립은 모두 **Omni 1.2 Flash** 로 만든다. Omni 1.1 Flash 는 12/7 지원 중단이다.
+- 제작을 시작하기 전에 프로젝트마다 에이전트 설정(톱니) → 동영상 기본값 → 모델을 Omni 1.2 Flash, 9:16, x1 로 바꾼다. 대상은 Mochi /u/0 b4b28eeb, /u/2 e9990f1d, hoohihi /u/1 e7e93a48, Tofu /u/3 bd7aa60c, /u/4 a1916773 이다. 직접 모드에서는 설정 칩에서 고른다.
+- 첫 회차에는 클립 길이(10초), 크레딧 차감, 캐릭터 외형, 소리 크기를 1.1 과 비교해 RESUME.md 에 적는다.
+
 ## 2026-11-30 성장 프롬프트 8종
 
 기획, 소재 고갈, 후킹, 파이프라인, 알고리즘, 수익화, 주간 분석, 12개월 로드맵용 프롬프트는 `growth-prompts.md`에 있다.
