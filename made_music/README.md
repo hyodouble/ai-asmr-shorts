@@ -72,3 +72,5 @@ Pixabay tracks kept getting YouTube Content ID claims, so from 2026-10-09 every 
 | woodpecker-snowy-park-rescue_flowmusic-ai.m4a | Tofu #58 | 2026-12-05 |
 | gingerbread-doorway_flowmusic-ai.m4a | Mochi #64 | 2026-12-06 |
 | snow-mound-mishap_flowmusic-ai.m4a | Tofu #59 | 2026-12-06 |
+| christmas-morning-surprise_flowmusic-ai.m4a | Mochi #66 | 2026-12-08 |
+| frozen-lamp-post-rescue_flowmusic-ai.m4a | Tofu #61 | 2026-12-08 |
