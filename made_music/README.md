@@ -80,3 +80,5 @@ Pixabay tracks kept getting YouTube Content ID claims, so from 2026-10-09 every 
 | stick-in-the-ice_flowmusic-ai.m4a | Tofu #63 | 2026-12-10 |
 | stocking-tug_flowmusic-ai.m4a | Mochi #69 | 2026-12-11 |
 | pond-waltz_flowmusic-ai.m4a | Tofu #64 | 2026-12-11 |
+| paws-and-sleigh-bells_flowmusic-ai.m4a | Mochi #70 | 2026-12-13 |
+| snowy-park-dusk_flowmusic-ai.m4a | Tofu #65 | 2026-12-13 |
