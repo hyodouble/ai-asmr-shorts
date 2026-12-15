@@ -86,3 +86,5 @@ Pixabay tracks kept getting YouTube Content ID claims, so from 2026-10-09 every 
 | snow-pillow-lullaby_flowmusic-ai.m4a | Tofu #66 | 2026-12-13 |
 | hamster-kitchen_flowmusic-ai.m4a | Mochi #72 | 2026-12-14 |
 | penguin-on-one-leg_flowmusic-ai.m4a | Tofu #67 | 2026-12-14 |
+| flour-coin-hunt_flowmusic-ai.m4a | Mochi #73 | 2026-12-15 |
+| mandarin-hat_flowmusic-ai.m4a | Tofu #68 | 2026-12-15 |
