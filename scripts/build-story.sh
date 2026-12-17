@@ -21,7 +21,7 @@ D=${1:?workdir}
 cd "$D"
 mkdir -p out frames
 SPEED=${SPEED:-1}; TARGET=-16; MAXCLEAN=6; PEAKROOM=${PEAKROOM:-12}; MAXGAIN=${MAXGAIN:-30}; DN=${DN:-0.001}
-DELOGO="delogo=x=574:y=1138:w=56:h=56"
+DELOGO="delogo=x=568:y=1130:w=64:h=66"
 # Any clip that needs more than MAXCLEAN dB of gain gets denoised first: Flow's hiss and the rumble band
 # under ~300 Hz rise with the gain (Mochi #1: -26..-30 LUFS clips boosted 10-14 dB showed a hiss bed).
 # Cut the rumble, then non-local-means denoise (beat afftdn and gates in 2026-10-04 tests: SNR 0.8 -> 5.7 dB).
